@@ -1,6 +1,6 @@
 ### elasticsearch kibana list and delete index
 
-GET _cat/indices?pretty&s=i
+GET _cat/indices?pretty&s=i                               
 DELETE <indexName>
 
 https://stackoverflow.com/questions/17426521/list-all-indexes-on-elasticsearch-server
